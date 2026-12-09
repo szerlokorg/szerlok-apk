@@ -1,8 +1,8 @@
 # SzerLok – wersja testowa
 
-Aplikacja na Androida dla grup motocyklowych: pozycje grupy na żywo podczas wspólnej wyprawy.
+Aplikacja na Androida dla grup motocyklowych: pozycje grupy na żywo podczas wspólnego wyjazdu.
 
-**Aktualna wersja: 0.4.21 (36)**
+**Aktualna wersja: 0.4.23 (38)**
 
 ## Instalacja
 
