@@ -2,7 +2,7 @@
 
 Aplikacja na Androida dla grup motocyklowych: pozycje grupy na żywo podczas wspólnego wyjazdu.
 
-**Aktualna wersja: 0.4.25 (40)**
+**Aktualna wersja: 0.4.26 (41)**
 
 ## Instalacja
 
